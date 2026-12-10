@@ -30,11 +30,11 @@
   "devDependencies": {
     "@types/three": "^0.187.0",
     "eslint-config-plus-prettier": "4.3.3",
-    "playwright": "^1.65.0",
-    "sharp": "0.35.5",
+    "playwright": "^1.65.2",
+    "sharp": "0.35.6",
     "typescript": "6.0.3",
-    "vite": "8.3.7",
-    "vitest": "5.1.0"
+    "vite": "8.4.2",
+    "vitest": "5.1.2"
   },
   "private": true,
   "prettier": "eslint-config-plus-prettier/prettier"
