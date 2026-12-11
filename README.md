@@ -73,10 +73,12 @@ npm run build      # build the static site into dist/
 Changes reach `main` through pull requests, checked by
 `.github/workflows/code-quality.yml`. Releases are made on purpose: running
 **Release please** from the Actions tab opens a release pull request with the
-changelog, and merging it publishes the release. Running **Deploy please**
-(`.github/workflows/deploy-please.yml`) then builds the latest release and
-deploys it to GitHub Pages; give it an older version to roll back.
-Dependencies are updated monthly by `.github/workflows/update-please.yml`.
+changelog, and merging it publishes the release, which **Deploy please**
+(`.github/workflows/deploy-please.yml`) then builds and deploys to GitHub
+Pages by itself. Run Deploy please by hand to deploy the latest release again,
+or give it an older version to roll back. Dependencies are updated monthly by
+`.github/workflows/update-please.yml`. The steps of all three are shared, in
+[druewilding/workflows](https://github.com/druewilding/workflows).
 
 ## The 3D version (in the making)
 
