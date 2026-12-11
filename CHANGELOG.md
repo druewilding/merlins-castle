@@ -1,5 +1,19 @@
 # Changelog
 
+## [2.14.1](https://github.com/druewilding/merlins-castle/compare/v2.14.0...v2.14.1) (2026-12-11)
+
+
+### Chores
+
+* Update dependencies ([#118](https://github.com/druewilding/merlins-castle/issues/118)) ([91ed339](https://github.com/druewilding/merlins-castle/commit/91ed3391639a4c50f39faa0b37260df50bac35a1))
+* Update dependencies ([#119](https://github.com/druewilding/merlins-castle/issues/119)) ([bbcbe3b](https://github.com/druewilding/merlins-castle/commit/bbcbe3bb164eeef12ce0b2c39e4e4b3855364d6d))
+* Update playwright to ^1.66.0 ([#121](https://github.com/druewilding/merlins-castle/issues/121)) ([846acb5](https://github.com/druewilding/merlins-castle/commit/846acb56956af8b32371e7545335745cdbc6bc96))
+
+
+### Continuous Integration
+
+* Use the shared workflows from druewilding/workflows ([#120](https://github.com/druewilding/merlins-castle/issues/120)) ([fcf03fc](https://github.com/druewilding/merlins-castle/commit/fcf03fc1ef9f847e9565b4ac4a00727d8e307aeb))
+
 ## [2.14.0](https://github.com/druewilding/merlins-castle/compare/v2.13.0...v2.14.0) (2026-10-25)
 
 
